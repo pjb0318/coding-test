@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE / Editor personal settings
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+tmp/
+temp/
+*.tmp
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# C / C++ build artifacts
+*.out
+*.o
+*.obj
+*.exe
+*.app
+*.dSYM/
+*.gcno
+*.gcda
+*.gcov
+a.out
+build/
+cmake-build-*/
+
+# Java build artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
+out/
