@@ -49,3 +49,6 @@ cmake-build-*/
 *.ear
 target/
 out/
+
+# Local scratch / practice folder (not pushed to GitHub)
+practice/

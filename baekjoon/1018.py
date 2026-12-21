@@ -37,4 +37,4 @@ for i in range(N-7):
 
 print(min(count))
 
-##conv 느낌으로 풀었음. 
+##conv 느낌으로 풀었음.

@@ -19,9 +19,9 @@ coding-test/
 
 ## 파일명 규칙
 
-- `baekjoon/`: 문제 번호 사용 (예: `1920.cpp`)
-- `programmers/`: 문제 번호 사용 (예: `42576.cpp`)
-- `data-structures/`: 영문 소문자와 하이픈 사용 (예: `linked-list.cpp`)
+- `baekjoon/`: 문제 번호 사용 (예: `1920.py`)
+- `programmers/`: 문제 번호 사용 (예: `42576.py`)
+- `data-structures/`: 영문 소문자와 하이픈 사용 (예: `linked-list.c`)
 
 ## 관리 원칙
 
