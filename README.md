@@ -14,7 +14,7 @@ coding-test/
 ## 사용 언어
 
 - C (C17)
-- C++ (C++17)
+- Python 
 - 추후 Java 사용 가능
 
 ## 파일명 규칙
